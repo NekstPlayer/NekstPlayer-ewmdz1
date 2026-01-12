@@ -1,0 +1,14 @@
+C:\Users\V110\source\repos\Dz1\Dz1\obj\Debug\net9.0\Dz1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\V110\source\repos\Dz1\Dz1\obj\Debug\net9.0\Dz1.AssemblyInfoInputs.cache
+C:\Users\V110\source\repos\Dz1\Dz1\obj\Debug\net9.0\Dz1.AssemblyInfo.cs
+C:\Users\V110\source\repos\Dz1\Dz1\obj\Debug\net9.0\Dz1.csproj.CoreCompileInputs.cache
+C:\Users\V110\source\repos\Dz1\Dz1\bin\Debug\net9.0\Dz1.exe
+C:\Users\V110\source\repos\Dz1\Dz1\bin\Debug\net9.0\Dz1.deps.json
+C:\Users\V110\source\repos\Dz1\Dz1\bin\Debug\net9.0\Dz1.runtimeconfig.json
+C:\Users\V110\source\repos\Dz1\Dz1\bin\Debug\net9.0\Dz1.dll
+C:\Users\V110\source\repos\Dz1\Dz1\bin\Debug\net9.0\Dz1.pdb
+C:\Users\V110\source\repos\Dz1\Dz1\obj\Debug\net9.0\Dz1.dll
+C:\Users\V110\source\repos\Dz1\Dz1\obj\Debug\net9.0\refint\Dz1.dll
+C:\Users\V110\source\repos\Dz1\Dz1\obj\Debug\net9.0\Dz1.pdb
+C:\Users\V110\source\repos\Dz1\Dz1\obj\Debug\net9.0\Dz1.genruntimeconfig.cache
+C:\Users\V110\source\repos\Dz1\Dz1\obj\Debug\net9.0\ref\Dz1.dll
